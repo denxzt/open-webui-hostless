@@ -1,4 +1,4 @@
-FROM ghcr.io/open-webui/open-webui:v0.13.3-slim
+FROM ghcr.io/open-webui/open-webui:main-slim
 
 ENV PORT=8080
 ENV WEBUI_AUTH=True
